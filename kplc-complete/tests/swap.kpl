@@ -1,0 +1,11 @@
+PROGRAM Swap;
+VAR a : INTEGER;
+    b : INTEGER;
+BEGIN
+  a := 10;
+  b := 20;
+  a, b := b, a;
+  CALL WRITEI(a);
+  CALL WRITELN;
+  CALL WRITEI(b);
+END.
